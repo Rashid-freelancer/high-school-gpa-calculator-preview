@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'sha256-ZEdWMlSO4DwrsVQjLfD1MDRHl+qDKsh6zP2r0UFGEdw='; img-src 'self' data:; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Percentage to GPA Converter With Editable Grade Bands</title>
+<meta name="description" content="Convert percentage grades to letters and 4.0 points using bands you can edit, with a common plus and minus preset or BigFuture&#x27;s chart.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://example.com/percentage-to-gpa-converter/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="High School GPA Calculator">
+<meta property="og:title" content="Percentage to GPA converter">
+<meta property="og:description" content="Convert percentage grades to letters and 4.0 points using bands you can edit, with a common plus and minus preset or BigFuture&#x27;s chart.">
+<meta property="og:url" content="https://example.com/percentage-to-gpa-converter/">
+<meta property="og:image" content="https://example.com/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="High School GPA Calculator">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Percentage to GPA converter">
+<meta name="twitter:description" content="Convert percentage grades to letters and 4.0 points using bands you can edit, with a common plus and minus preset or BigFuture&#x27;s chart.">
+<meta name="twitter:image" content="https://example.com/assets/share.png">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="icon" href="/high-school-gpa-calculator-preview/favicon.ico" sizes="48x48">
+<link rel="icon" href="/high-school-gpa-calculator-preview/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/high-school-gpa-calculator-preview/assets/icon-180.png">
+<link rel="manifest" href="/high-school-gpa-calculator-preview/site.webmanifest">
+<style>:root{--ink:#14213d;--paper:#fff;--wash:#f3f5f9;--rule:#d3d9e6;--field:#66708a;--muted:#47516a;--accent:#1d4ed8;--mark:#ffe27a;--ok:#11603a;--err:#a4001d;--on-ink:#fff;--on-ink-muted:#c8d2ea;--r:10px}*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding:12px 0 140px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;overflow-wrap:break-word}main{max-width:1040px;margin:0 auto;padding:8px 16px 0}main>:not(#tool):not(.tool){max-width:720px;margin-left:auto;margin-right:auto}h1{font-size:clamp(1.6rem,6vw,2.5rem);line-height:1.15;letter-spacing:-.02em;margin-top:14px;margin-bottom:10px}h1:after{content:"";display:block;width:64px;height:8px;background:var(--mark);border-radius:2px;margin-top:8px}h2{font-size:1.4rem;line-height:1.25;letter-spacing:-.01em;margin:40px auto 12px}h3{font-size:1.15rem;margin:24px 0 8px}p,ul,ol{margin-top:0;margin-bottom:14px}a{color:var(--accent);text-underline-offset:3px}:focus-visible{outline:3px solid var(--accent);outline-offset:2px}main:focus{outline:none}[hidden]{display:none!important}.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0!important}.skip{position:absolute;left:8px;top:-80px;background:var(--ink);color:#fff;padding:10px 16px;z-index:20;border-radius:8px}.skip:focus{top:8px}.top{border-bottom:2px solid var(--ink)}.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1040px;margin:0 auto;padding:4px 16px;position:relative;min-height:54px;flex-wrap:wrap}.wrap{max-width:1040px;margin:0 auto;padding:0 16px}.brand{font-weight:800;color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;line-height:1.2}.top ul{list-style:none;margin:0;padding:0}.top li a,.top li span{display:flex;align-items:center;min-height:44px;padding:0 9px;text-decoration:none;font-size:.95rem}.top li span{font-weight:700;box-shadow:inset 0 -4px 0 var(--mark)}.wide ul{display:flex;flex-wrap:wrap}.menu{display:none;margin:0;border:0;padding:0;background:none}.menu summary{border:1px solid var(--field);border-radius:8px;padding:0 14px;min-height:44px;line-height:42px;list-style:none}.menu summary::-webkit-details-marker{display:none}.menu[open] nav{position:absolute;left:0;right:0;top:100%;background:var(--paper);border-bottom:2px solid var(--ink);padding:4px 16px 12px;z-index:15;box-shadow:0 12px 24px #14213d2e}@media(max-width:1019px){.wide{display:none}.menu{display:block}}.crumbs ol{display:flex;flex-wrap:wrap;align-items:center;list-style:none;padding:0;margin:0 auto;font-size:.9rem;color:var(--muted)}.crumbs li{display:flex;align-items:center;min-height:44px}.crumbs li+li:before{content:"/";margin:0 8px}.crumbs a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}.by{font-size:.875rem;color:var(--muted);line-height:1.5}.bottom{background:var(--wash);border-top:1px solid var(--rule);margin-top:48px;padding:16px 0 96px;font-size:.95rem}.cols4{max-width:1040px;margin:0 auto;padding:0 16px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}@media(max-width:759px){.cols4{grid-template-columns:repeat(2,minmax(0,1fr))}}.bottom ul{list-style:none;margin:0;padding:0}.bottom li a,.bottom li span{display:inline-flex;align-items:center;min-height:44px;line-height:1.3}.ft{font-weight:700;margin:8px 0 0}button,input,select,textarea{font:inherit;font-size:16px;color:var(--ink)}input:not([type=checkbox]):not([type=radio]),select,textarea{width:100%;min-height:46px;padding:8px 10px;border:1px solid var(--field);border-radius:8px;background:var(--paper)}input::placeholder,textarea::placeholder{color:#5d6780}input[type=checkbox],input[type=radio]{width:22px;height:22px;margin:0;accent-color:var(--accent)}[aria-invalid]{border:2px solid var(--err)!important;background:#fff5f6!important}button{min-height:46px;min-width:46px;padding:8px 16px;border:1px solid var(--accent);border-radius:8px;background:var(--paper);color:var(--accent);font-weight:650;cursor:pointer}button:hover{background:#eef3ff}button.primary{background:var(--accent);color:#fff}button.primary:hover{background:#173fae}button.quiet{border-color:var(--field);color:var(--ink);font-weight:500}button.danger{color:var(--err)}button.link{border:0;background:none;text-decoration:underline;min-width:46px;padding:0 6px}button:disabled{opacity:.55;cursor:default}.f{display:block;min-width:0}.l{display:block;font-size:.83rem;font-weight:650;color:var(--muted);margin-bottom:2px}.opt{font-weight:400}.check{display:inline-flex;align-items:center;gap:8px;min-height:46px;margin-right:10px}.bar,.start,.data{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}.data{justify-content:space-between}fieldset{border:0;margin:0;padding:0;min-width:0}.seg{display:flex;align-items:center;gap:0}.seg legend{float:left;font-weight:650;font-size:.9rem;margin-right:8px;line-height:46px}.seg label{display:inline-flex;position:relative}.seg input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}.seg span{display:inline-flex;align-items:center;min-height:46px;padding:0 14px;border:1px solid var(--field)}.seg label:first-of-type span{border-radius:8px 0 0 8px}.seg label:last-of-type span{border-radius:0 8px 8px 0;border-left:0}.seg input:checked+span{background:var(--ink);color:#fff;font-weight:700}.seg input:focus-visible+span{outline:3px solid var(--accent);outline-offset:2px}.modes{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}.modes legend{font-weight:650}details{background:var(--paper);border:1px solid var(--rule);border-radius:8px;margin:8px 0;padding:0 12px}details[open]{padding-bottom:12px}summary{min-height:46px;padding:11px 0;line-height:1.45;font-weight:650;cursor:pointer}.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));align-items:start}.hint,.assume{font-size:.9rem;color:var(--muted);margin:6px 0}.hint{border-left:6px solid var(--mark);padding-left:10px}.note{color:var(--muted)}.err{color:var(--err);font-weight:650;margin:4px 0}.err:empty{display:none}#tool,.tool{background:var(--wash);border-radius:14px;padding:14px;border:1px solid var(--rule)}#tool h3,.tool h3{margin-top:0}.term{background:var(--paper);border:1px solid var(--rule);border-top:4px solid var(--ink);border-radius:var(--r);padding:10px 12px;margin:10px 0}.termhead{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;margin-bottom:6px}.tname{flex:1 1 160px;max-width:260px}.tyear{flex:0 0 104px}.termgpa{margin:0;align-self:center;font-weight:650;font-size:.95rem}.termgpa:empty{display:none}.row,.cols{display:grid;gap:8px;align-items:end;grid-template-columns:minmax(0,1.7fr) minmax(0,1.15fr) minmax(0,2.2fr) 68px minmax(0,1.4fr) 88px}.row.pct,.cols.pct{grid-template-columns:minmax(0,1.5fr) minmax(0,2.2fr) minmax(0,1.6fr) 76px minmax(0,1.1fr) 92px}.cols{font-size:.83rem;font-weight:650;color:var(--muted);margin-bottom:2px}.row{padding:6px 0;border-bottom:1px solid var(--rule);margin-bottom:2px}.many .row{content-visibility:auto;contain-intrinsic-size:auto 240px;padding-inline:4px;margin-inline:-4px}@media(min-width:900px){.many .row{contain-intrinsic-size:auto 60px}}.gradecell{display:flex;gap:6px;min-width:0}.gradecell .f{flex:1}.rt{display:none}.row .rm{padding:8px 4px}.msg{grid-column:1/-1;font-size:.9rem}.msg:empty{display:none}.term>[data-act=add-row]{margin-top:8px}@media(min-width:900px){.row .l{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}}@media(max-width:899px){.cols{display:none}.row,.row.pct{grid-template-columns:repeat(6,minmax(0,1fr));padding:10px 0 12px;border-bottom:2px solid var(--rule);gap:8px 6px}.row .name{grid-column:1/-1}.row .gradecell,.row .level{grid-column:span 3}.row.pct .gradecell,.row.pct .level{grid-column:1/-1}.row .cred{grid-column:span 2}.row .rt{display:block;grid-column:span 2;font-size:.92rem}.row .rep{display:none;grid-column:span 2}.row .rm{grid-column:span 2;font-size:.92rem}.row.open .rt{display:none}.row.open .rep{display:block}}#score-wrap{background:var(--ink);color:var(--on-ink);border-radius:var(--r) var(--r) 0 0;padding:14px}#score-wrap h3{color:var(--on-ink);margin:0 0 8px}#results{margin:14px 0;min-height:520px}#results:focus{outline:3px solid var(--accent)}.detail{background:var(--paper);border:1px solid var(--rule);border-top:0;border-radius:0 0 var(--r) var(--r);padding:12px 14px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}@media(min-width:900px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}}.card{border:1px solid #3a4a74;border-radius:8px;padding:8px 10px;display:flex;flex-direction:column;justify-content:space-between}.card .k{margin:0;font-size:.8rem;line-height:1.3;color:var(--on-ink-muted)}.card .v{margin:4px 0 0;font-size:1.6rem;font-weight:750;line-height:1.15;font-variant-numeric:tabular-nums}.card.main .v{font-size:2.3rem;color:var(--mark)}.na{font-size:.85rem;font-weight:400;color:var(--on-ink-muted)}.empty{font-weight:650}.flag{background:var(--mark);color:var(--ink);border-radius:8px;padding:8px 10px;font-weight:650}.flag.bad button{border-color:var(--ink);color:var(--ink);margin-left:6px}.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px;margin:0 0 12px}.facts dt{font-size:.82rem;color:var(--muted)}.facts dd{margin:0;font-weight:750}.echo{font-size:.9rem;border-left:6px solid var(--mark);padding-left:10px;margin-bottom:6px}.chip{margin:3px;font-weight:400;font-size:.9rem;text-align:left}.jump{margin:10px 0}.jump a{display:inline-flex;align-items:center;min-height:46px;padding:0 12px;border:1px solid var(--accent);border-radius:8px;margin-left:6px;background:var(--paper);text-decoration:none;font-weight:650}.panel{background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:12px 14px;margin:12px 0}.step{background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:10px 14px 14px;margin:12px 0}.step legend{font-weight:750;float:left;width:100%;margin-bottom:6px}.step legend+*{clear:both}.answer{border:2px solid var(--ink)}.verdict{font-weight:750;font-size:1.15rem}.ok{color:var(--ok)}.no{color:var(--err)}.combos{list-style:none;padding:0}.combos li{margin:8px 0}.g{display:inline-block;background:var(--mark);border-radius:6px;padding:2px 10px;font-weight:750}.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.cvrow{display:grid;gap:8px;grid-template-columns:2fr 1fr auto;align-items:end;margin:10px 0}.cvrow>span{width:92px}.curow{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));align-items:end;margin-bottom:10px;border-bottom:1px solid var(--rule);padding-bottom:10px}#paste-preview{list-style:none;padding:0}#paste-preview li{display:grid;grid-template-columns:1fr auto;gap:6px;align-items:end;margin-bottom:10px}#paste-preview li>div{grid-column:1/-1}#confirm{position:fixed;left:8px;right:8px;bottom:8px;max-width:520px;margin:0 auto;z-index:12;background:var(--paper);border:2px solid var(--ink);border-radius:var(--r);padding:14px;box-shadow:0 10px 32px #14213d59}.toast{position:fixed;left:8px;right:8px;bottom:74px;max-width:520px;margin:0 auto;z-index:11;display:flex;gap:8px;align-items:center;background:var(--paper);border:2px solid var(--ink);border-radius:var(--r);padding:6px 8px 6px 14px;box-shadow:0 8px 24px #14213d40}.toast #status{flex:1;font-weight:650}.toast:not(.on){width:1px;height:1px;overflow:hidden;clip-path:inset(50%);padding:0;border:0;visibility:visible;box-shadow:none}.toast:not(.on) button{visibility:hidden}#sticky{position:fixed;left:8px;right:8px;bottom:8px;max-width:560px;margin:0 auto;z-index:10;background:var(--ink);color:#fff;border:2px solid var(--mark);box-shadow:0 6px 18px #14213d59;font-variant-numeric:tabular-nums}#sticky:hover{background:#22325a}.tw{overflow-x:auto;margin:14px 0}table{border-collapse:collapse;width:100%;font-size:.95rem}caption{text-align:left;font-weight:650;padding:4px 0}th,td{border-bottom:1px solid var(--rule);padding:8px;text-align:left;vertical-align:top}thead th,tr:first-child th{border-bottom:2px solid var(--ink)}.swipe{display:none;font-size:.85rem;color:var(--muted);margin:14px auto 0}#rp-tbody input{min-width:84px}@media(max-width:639px){main{padding:4px 10px 0}#tool,.tool{padding:8px;border-radius:10px}.term,.panel,.step{padding-left:10px;padding-right:10px}.grid{grid-template-columns:1fr}.cvrow{grid-template-columns:1fr 1fr}.cvrow>span{display:none}.cvrow button,.cvrow .msg{grid-column:1/-1}.curow{grid-template-columns:1fr 1fr}.pair{grid-template-columns:1fr}.swipe,.stack table,.stack tbody,.stack tr,.stack td,#rp-tbody,#rp-tbody tr,#rp-tbody th,#rp-tbody td{display:block}.stack thead,.tool .tw thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#rp-path table{display:block}.stack tr,#rp-tbody tr{border:1px solid var(--rule);border-radius:8px;padding:6px 10px;margin-bottom:10px;background:var(--paper)}.stack td,#rp-tbody td,#rp-tbody th{border:0;padding:4px 0}.stack td:before,#rp-tbody td:before{content:attr(data-label);display:block;font-size:.8rem;font-weight:650;color:var(--muted)}}#results .bar button{flex:1 1 140px}code{font-size:.9em;background:var(--wash);padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}figure{margin:20px auto;padding:14px;border:1px solid var(--rule);border-radius:var(--r);background:var(--wash)}figcaption{font-size:.9rem;color:var(--muted);margin-top:8px;flex-basis:100%}.flow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;text-align:center}.flow div{background:var(--paper);border:2px solid var(--ink);border-radius:8px;padding:10px 14px;font-weight:700}.flow span{font-size:1.4rem;font-weight:700}.bars p{margin:4px 0}.b{background:var(--accent);color:#fff;padding:6px 10px;border-radius:6px;font-weight:700}.b.alt{background:var(--ok)}.w100{width:100%}.w77{width:76.7%}.cta{display:flex;flex-wrap:wrap;gap:0 18px;margin-bottom:4px}.cta a{display:inline-flex;align-items:center;min-height:44px;font-weight:650}blockquote{margin:16px auto;padding:8px 14px;border-left:6px solid var(--mark);background:var(--wash)}.toc ul{margin:0;padding-left:20px}.toc a{display:inline-block;padding:11px 0;min-height:46px}.share{margin-top:28px}#printsheet{display:none}@media print{.top,.bottom,.skip,.toc,.crumbs,.share{display:none!important}body{color:#000}body:has(#printsheet:not(:empty))>:not(#printsheet){display:none!important}#printsheet:not(:empty){display:block}tr,.combos li{break-inside:avoid}}.assume{display:flex;align-items:center;gap:6px}.assume span{flex:1}@media(max-width:639px){.cta{gap:0 14px;font-size:.9rem}.start{flex-wrap:nowrap;gap:6px}.start .seg span{padding:0 12px}.start button{padding:6px 10px;font-size:.93rem}.start{flex-wrap:wrap}.tname{flex:1 1 140px}.cta a{min-height:44px}h1{margin-top:8px}}.row .rt{white-space:nowrap}@media(max-width:899px){.row .level select,.row .gradecell select{padding-left:6px;padding-right:2px}}@media(min-width:900px)and (max-width:1099px){.row select{font-size:1rem;padding-left:5px;padding-right:0}.row,.cols{gap:6px}}@media(max-width:639px){.row:not(.pct) .gradecell{grid-column:span 2}.row:not(.pct) .level{grid-column:span 4}}@media(max-width:359px){.row .rt,.row .rm{padding-left:2px;padding-right:2px;font-size:.875rem}}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "url": "https://example.com/percentage-to-gpa-converter/", "name": "Percentage to GPA converter", "description": "Convert percentage grades to letters and 4.0 points using bands you can edit, with a common plus and minus preset or BigFuture's chart.", "isPartOf": {"@id": "https://example.com/#website"}, "author": {"@type": "Person", "@id": "https://example.com/author/maya-bennett/#person", "name": "Maya Bennett", "url": "https://example.com/author/maya-bennett/", "description": "Pen name of the author and owner of this website"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://example.com/"}, {"@type": "ListItem", "position": 2, "name": "Percentage to GPA converter", "item": "https://example.com/percentage-to-gpa-converter/"}]}, {"@type": "WebSite", "@id": "https://example.com/#website", "url": "https://example.com/", "name": "High School GPA Calculator", "inLanguage": "en-US"}, {"@type": "WebApplication", "name": "Percentage to GPA converter", "description": "Convert percentage grades to letters and 4.0 points using bands you can edit, with a common plus and minus preset or BigFuture's chart.", "url": "https://example.com/percentage-to-gpa-converter/", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}]}</script><script src="/high-school-gpa-calculator-preview/assets/math.js?v=590addab" defer></script><script src="/high-school-gpa-calculator-preview/assets/views.js?v=6ba10fcb" defer></script><script src="/high-school-gpa-calculator-preview/assets/tool-math.js?v=2b1bf52b" defer></script><script src="/high-school-gpa-calculator-preview/assets/common.js?v=fec57b5b" defer></script><script src="/high-school-gpa-calculator-preview/assets/converter.js?v=82d028b8" defer></script><script src="/high-school-gpa-calculator-preview/assets/share.js?v=a4a69d0a" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap"><a class="brand" href="/high-school-gpa-calculator-preview/">High School GPA Calculator</a><nav class="wide" aria-label="Main"><ul><li><a href="/high-school-gpa-calculator-preview/">Calculator</a></li><li><span aria-current="page">Percent to GPA</span></li><li><a href="/high-school-gpa-calculator-preview/raise-gpa-calculator/">Raise GPA</a></li><li><a href="/high-school-gpa-calculator-preview/weighted-vs-unweighted-gpa/">Weighted vs unweighted</a></li><li><a href="/high-school-gpa-calculator-preview/how-to-calculate-high-school-gpa/">How to calculate</a></li><li><a href="/high-school-gpa-calculator-preview/about/">About</a></li></ul></nav><details class="menu"><summary>Menu</summary><nav aria-label="Main"><ul><li><a href="/high-school-gpa-calculator-preview/">Calculator</a></li><li><span aria-current="page">Percent to GPA</span></li><li><a href="/high-school-gpa-calculator-preview/raise-gpa-calculator/">Raise GPA</a></li><li><a href="/high-school-gpa-calculator-preview/weighted-vs-unweighted-gpa/">Weighted vs unweighted</a></li><li><a href="/high-school-gpa-calculator-preview/how-to-calculate-high-school-gpa/">How to calculate</a></li><li><a href="/high-school-gpa-calculator-preview/about/">About</a></li></ul></nav></details></div></header>
+<main id="main" tabindex="-1">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/high-school-gpa-calculator-preview/">Home</a></li><li aria-current="page">Percentage to GPA converter</li></ol></nav><h1>Percentage to GPA converter</h1>
+<p class="by">By <a href="/high-school-gpa-calculator-preview/author/maya-bennett/">Maya Bennett</a> (pen name) | Published: [PUBLISH DATE] | Last checked: [LAST CHECKED DATE]</p>
+<p>Pick a band table, enter a percentage and see the letter grade and <a href="/high-school-gpa-calculator-preview/methodology/">grade points</a>. There is no single official conversion, so match the bands to your school before you trust the result.</p>
+<h2 id="convert-your-grades">Convert your grades</h2>
+<div class="tool" id="cv-tool"><noscript><p class="err">The converter needs JavaScript. The band tables below still work by hand.</p></noscript><form id="cv-form"><fieldset id="cv-fs" disabled><legend class="sr">Percentage to GPA converter</legend><p><strong>Grades stay in your browser. Nothing is uploaded.</strong> Nothing on this page is saved.</p><fieldset class="modes"><legend>Band set (match your school)</legend><label class="check"><input type="radio" name="bandset" value="common" checked> Common plus and minus</label><label class="check"><input type="radio" name="bandset" value="bigfuture"> BigFuture whole letters</label><label class="check"><input type="radio" name="bandset" value="custom"> Custom</label></fieldset><div id="cv-custom" hidden><p class="note">Leave unused letters blank.</p><div class="grid"><label class="f"><span class="l">A+ starts at</span><input id="cv-b0" type="text" inputmode="decimal" maxlength="16" autocomplete="off" min="0" max="100" step="0.1" value="97"></label><label class="f"><span class="l">A starts at</span><input id="cv-b1" type="text" inputmode="decimal" maxlength="16" autocomplete="off" min="0" max="100" step="0.1" value="93"></label><label class="f"><span class="l">A- starts at</span><input id="cv-b2" type="text" inputmode="decimal" maxlength="16" autocomplete="off" min="0" max="100" step="0.1" value="90"></label><label class="f"><span class="l">B+ starts at</span><input id="cv-b3" type="text" inputmode="decimal" maxlength="16" autocomplete="off" min="0" max="100" step="0.1" value="87"></label><label class="f"><span class="l">B starts at</span><input id="cv-b4" type="text" inputmode="decimal" maxlength="16" autocomplete="off" min="0" max="100" step="0.1" value="83"></label><label class="f"><span class="l">B- starts at</span><input id="cv-b5" type="text" inputmode="decimal" maxlength="16" autocomplete="off" min="0" max="100" step="0.1" value="80"></label><label class="f"><span class="l">C+ starts at</span><input id="cv-b6" type="text" inputmode="decimal" maxlength="16" autocomplete="off" min="0" max="100" step="0.1" value="77"></label><label class="f"><span class="l">C starts at</span><input id="cv-b7" type="text" inputmode="decimal" maxlength="16" autocomplete="off" min="0" max="100" step="0.1" value="73"></label><label class="f"><span class="l">C- starts at</span><input id="cv-b8" type="text" inputmode="decimal" maxlength="16" autocomplete="off" min="0" max="100" step="0.1" value="70"></label><label class="f"><span class="l">D+ starts at</span><input id="cv-b9" type="text" inputmode="decimal" maxlength="16" autocomplete="off" min="0" max="100" step="0.1" value="67"></label><label class="f"><span class="l">D starts at</span><input id="cv-b10" type="text" inputmode="decimal" maxlength="16" autocomplete="off" min="0" max="100" step="0.1" value="63"></label><label class="f"><span class="l">D- starts at</span><input id="cv-b11" type="text" inputmode="decimal" maxlength="16" autocomplete="off" min="0" max="100" step="0.1" value="60"></label></div></div><label class="check"><input type="checkbox" id="cv-round"> Round percentages to the nearest whole number first</label><div id="cv-rows"><div class="cvrow" data-i="0"><label class="f"><span class="l">Percentage grade, class 1</span><input data-f="pct" type="text"></label><label class="f"><span class="l">Credits, class 1</span><input data-f="credits" type="text" value="1"></label><span></span><p class="msg"></p></div></div><p><button type="button" id="cv-add">+ Add another class</button> <button type="button" id="cv-clear" class="quiet danger">Clear all</button></p><details><summary>Band table and A+ value</summary><div class="grid"><label class="f"><span class="l">A+ value</span><select id="cv-aplus"><option value="4">4.0</option><option value="4.33">4.33</option></select></label></div><div class="tw" id="cv-active"><table><caption>Active bands (lower limit)</caption><tr><th scope="col">A+</th><th scope="col">A</th><th scope="col">A-</th><th scope="col">B+</th><th scope="col">B</th><th scope="col">B-</th><th scope="col">C+</th><th scope="col">C</th><th scope="col">C-</th><th scope="col">D+</th><th scope="col">D</th><th scope="col">D-</th></tr><tr><td>97</td><td>93</td><td>90</td><td>87</td><td>83</td><td>80</td><td>77</td><td>73</td><td>70</td><td>67</td><td>63</td><td>60</td></tr></table></div></details><section class="panel" aria-label="Converter result"><div id="cv-total"><p class="note">Enter a percentage to convert it.</p></div><p id="cv-echo" class="echo"></p><p><button type="button" id="cv-copy">Copy result</button> <button type="button" id="cv-lines">Copy lines for the GPA calculator</button></p><p id="cv-status" role="status"></p><label class="f"><span class="sr">Text to copy</span><textarea id="cv-copybox" rows="6" readonly hidden></textarea></label></section><div class="panel"><label class="f"><span class="l">Letter grade to percentage range</span><select id="cv-letter"><option value="A+">A+</option><option value="A">A</option><option value="A-">A-</option><option value="B+">B+</option><option value="B" selected>B</option><option value="B-">B-</option><option value="C+">C+</option><option value="C">C</option><option value="C-">C-</option><option value="D+">D+</option><option value="D">D</option><option value="D-">D-</option><option value="F">F</option></select></label><p id="cv-range" class="verdict"></p></div></fieldset></form><p class="sr" id="announce" aria-live="polite"></p></div><p class="note">The calculator converts pasted percentages with its own band setting, so choose the same bands there.</p><details class="toc"><summary>On this page</summary><ul><li><a href="#convert-your-grades">Convert your grades</a></li><li><a href="#how-does-percentage-become-gpa">How does percentage become GPA?</a></li><li><a href="#the-two-preset-tables">The two preset tables</a></li><li><a href="#what-gpa-is-85-percent-and-other-common-scores">What GPA is 85 percent? And other common scores</a></li><li><a href="#what-happens-to-a-score-like-89-5">What happens to a score like 89.5?</a></li><li><a href="#should-i-average-my-percentages-first">Should I average my percentages first?</a></li><li><a href="#can-i-turn-a-gpa-back-into-a-percentage">Can I turn a GPA back into a percentage?</a></li><li><a href="#what-about-weighted-classes">What about weighted classes?</a></li><li><a href="#using-custom-bands">Using custom bands</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li></ul></details>
+<p>The copied lines can be pasted into the list box on the <a href="/high-school-gpa-calculator-preview/">high school GPA calculator</a>, where you can add class levels for weighted GPA.</p>
+<h2 id="how-does-percentage-become-gpa">How does percentage become GPA?</h2>
+<p>In two steps. The percentage finds a letter in the band table. The letter gives the points. Multiplying a percentage by 0.04 skips your school's bands and gives misleading results.</p>
+<h2 id="the-two-preset-tables">The two preset tables</h2>
+<h3>Common plus and minus (a convention)</h3>
+<p class="swipe">Wide table: scroll sideways inside it.</p><div class="tw" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Letter</th>
+<th>A+</th>
+<th>A</th>
+<th>A-</th>
+<th>B+</th>
+<th>B</th>
+<th>B-</th>
+<th>C+</th>
+<th>C</th>
+<th>C-</th>
+<th>D+</th>
+<th>D</th>
+<th>D-</th>
+<th>F</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>From</td>
+<td>97</td>
+<td>93</td>
+<td>90</td>
+<td>87</td>
+<td>83</td>
+<td>80</td>
+<td>77</td>
+<td>73</td>
+<td>70</td>
+<td>67</td>
+<td>63</td>
+<td>60</td>
+<td>below 60</td>
+</tr>
+<tr>
+<td>Points</td>
+<td>4.0</td>
+<td>4.0</td>
+<td>3.7</td>
+<td>3.3</td>
+<td>3.0</td>
+<td>2.7</td>
+<td>2.3</td>
+<td>2.0</td>
+<td>1.7</td>
+<td>1.3</td>
+<td>1.0</td>
+<td>0.7</td>
+<td>0.0</td>
+</tr>
+</tbody>
+</table></div>
+<h3>BigFuture whole-letter example</h3>
+<div class="tw stack" tabindex="0" role="region" aria-label="Table"><table role="table">
+<thead>
+<tr role="row">
+<th role="columnheader">Letter</th>
+<th role="columnheader">A</th>
+<th role="columnheader">B</th>
+<th role="columnheader">C</th>
+<th role="columnheader">D</th>
+<th role="columnheader">E or F</th>
+</tr>
+</thead>
+<tbody>
+<tr role="row">
+<td role="cell" data-label="Letter">Range</td>
+<td role="cell" data-label="A">90 to 100</td>
+<td role="cell" data-label="B">80 to 89</td>
+<td role="cell" data-label="C">70 to 79</td>
+<td role="cell" data-label="D">66 to 69</td>
+<td role="cell" data-label="E or F">below 65</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Letter">Points</td>
+<td role="cell" data-label="A">4.0</td>
+<td role="cell" data-label="B">3.0</td>
+<td role="cell" data-label="C">2.0</td>
+<td role="cell" data-label="D">1.0</td>
+<td role="cell" data-label="E or F">0.0</td>
+</tr>
+</tbody>
+</table></div>
+<p>This comes from <a rel="noopener" href="https://bigfuture.collegeboard.org/plan-for-college/get-started/how-to-calculate-gpa-4.0-scale">BigFuture's 4.0 scale article</a>, which describes one commonly used system. The chart leaves 65 unassigned, so the converter does too.</p>
+<h2 id="what-gpa-is-85-percent-and-other-common-scores">What GPA is 85 percent? And other common scores</h2>
+<div class="tw" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Percentage</th>
+<th>Common preset</th>
+<th>BigFuture example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>98</td>
+<td>A+, 4.0</td>
+<td>A, 4.0</td>
+</tr>
+<tr>
+<td>95</td>
+<td>A, 4.0</td>
+<td>A, 4.0</td>
+</tr>
+<tr>
+<td>92</td>
+<td>A-, 3.7</td>
+<td>A, 4.0</td>
+</tr>
+<tr>
+<td>89.5</td>
+<td>B+, 3.3</td>
+<td>B, 3.0</td>
+</tr>
+<tr>
+<td>88</td>
+<td>B+, 3.3</td>
+<td>B, 3.0</td>
+</tr>
+<tr>
+<td>85</td>
+<td>B, 3.0</td>
+<td>B, 3.0</td>
+</tr>
+<tr>
+<td>82</td>
+<td>B-, 2.7</td>
+<td>B, 3.0</td>
+</tr>
+<tr>
+<td>78</td>
+<td>C+, 2.3</td>
+<td>C, 2.0</td>
+</tr>
+<tr>
+<td>75</td>
+<td>C, 2.0</td>
+<td>C, 2.0</td>
+</tr>
+<tr>
+<td>72</td>
+<td>C-, 1.7</td>
+<td>C, 2.0</td>
+</tr>
+<tr>
+<td>68</td>
+<td>D+, 1.3</td>
+<td>D, 1.0</td>
+</tr>
+<tr>
+<td>65</td>
+<td>D, 1.0</td>
+<td>Not assigned</td>
+</tr>
+<tr>
+<td>61</td>
+<td>D-, 0.7</td>
+<td>F, 0.0</td>
+</tr>
+<tr>
+<td>55</td>
+<td>F, 0.0</td>
+<td>F, 0.0</td>
+</tr>
+</tbody>
+</table></div>
+<p>A single class percentage gives grade points, not your overall GPA.</p>
+<h2 id="what-happens-to-a-score-like-89-5">What happens to a score like 89.5?</h2>
+<p>By default it takes the highest band whose lower limit it reaches, so 89.5 stays a B+. If your school rounds to whole numbers first, turn rounding on and it becomes 90, an A-. Ask which your school does.</p>
+<h2 id="should-i-average-my-percentages-first">Should I average my percentages first?</h2>
+<p>No. Convert each class, then weight by credits. Take 92 and 85 in 1-credit classes and 78 in a half-credit class, using the common preset:</p>
+<p>(3.7 × 1 + 3.0 × 1 + 2.3 × 0.5) ÷ 2.5 = 7.85 ÷ 2.5 = <strong>3.14</strong></p>
+<p>The plain average of the three percentages is 85, which would suggest 3.0. Under the BigFuture example, the same three classes give 8.0 ÷ 2.5 = 3.20.</p>
+<h2 id="can-i-turn-a-gpa-back-into-a-percentage">Can I turn a GPA back into a percentage?</h2>
+<p>Only as a range, and only for a single grade. In the common preset, 3.0 is a B, from 83 up to 87. A cumulative GPA mixes many classes, so it has no exact percentage.</p>
+<h2 id="what-about-weighted-classes">What about weighted classes?</h2>
+<p>The converter gives <a href="/high-school-gpa-calculator-preview/weighted-vs-unweighted-gpa/">unweighted points</a>. Honors or AP weighting is added afterwards, as explained in <a href="/high-school-gpa-calculator-preview/how-to-calculate-high-school-gpa/">how to calculate high school GPA</a>.</p>
+<h2 id="using-custom-bands">Using custom bands</h2>
+<p>Choose Custom and enter the lowest percentage for each letter your school uses. Leave unused letters blank. Scores below your lowest band count as F. Your bands stay on your device. The boundary rule is the same one described in our <a href="/high-school-gpa-calculator-preview/methodology/">methodology</a>.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3>Is this the conversion colleges use?</h3>
+<p>Not necessarily. Colleges set their own methods. Report your grades the way your school records them unless a form tells you otherwise.</p>
+<h3>My school counts 93 as a 4.0 but has no A-. What do I do?</h3>
+<p>Use Custom and enter only the letters your school gives.</p>
+<h3>Can I convert a percentage above 100?</h3>
+<p>The tool accepts up to 120 for extra credit. It does not add points beyond the top band.</p>
+<h3>Why does another converter give a different number?</h3>
+<p>It probably uses other band limits or multiplies the percentage. Compare the tables, not only the answers.</p><p class="share"><button type="button" id="share" hidden>Share this page</button> <span id="share-status" role="status"></span></p>
+</main>
+<footer class="bottom"><nav aria-label="Footer" class="cols4"><div><p class="ft">Tools</p><ul><li><a href="/high-school-gpa-calculator-preview/">High school GPA calculator</a></li><li><span aria-current="page">Percentage converter</span></li><li><a href="/high-school-gpa-calculator-preview/raise-gpa-calculator/">Raise GPA planner</a></li></ul></div><div><p class="ft">Guides</p><ul><li><a href="/high-school-gpa-calculator-preview/weighted-vs-unweighted-gpa/">Weighted and unweighted GPA</a></li><li><a href="/high-school-gpa-calculator-preview/how-to-calculate-high-school-gpa/">Calculating GPA step by step</a></li></ul></div><div><p class="ft">Trust</p><ul><li><a href="/high-school-gpa-calculator-preview/methodology/">Methodology</a></li><li><a href="/high-school-gpa-calculator-preview/sources/">Sources</a></li><li><a href="/high-school-gpa-calculator-preview/corrections-and-updates/">Corrections</a></li><li><a href="/high-school-gpa-calculator-preview/about/">About this site</a></li><li><a href="/high-school-gpa-calculator-preview/author/maya-bennett/">Maya Bennett (pen name)</a></li></ul></div><div><p class="ft">Legal and help</p><ul><li><a href="/high-school-gpa-calculator-preview/privacy/">Privacy</a></li><li><a href="/high-school-gpa-calculator-preview/terms/">Terms</a></li><li><a href="/high-school-gpa-calculator-preview/accessibility/">Accessibility</a></li><li><a href="/high-school-gpa-calculator-preview/contact/">Contact us</a></li></ul></div></nav><div class="wrap"><p>Results are estimates. Your school transcript is the official record. Not affiliated with any school, college or testing organization.</p><p>No ads and no affiliate links at launch.</p></div></footer>
+</body>
+</html>
